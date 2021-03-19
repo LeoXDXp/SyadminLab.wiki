@@ -2,7 +2,7 @@
 
 Función que recibe un pandas dataframe con la información necesaria para formatear la salida en formato MTrack [mdf](https://imagescience.org/meijering/software/mtrackj/format/). Permite cambiar la columna mediante la que se realiza la agrupación de puntos de un track.
 
-Es llamada al final del código, después de _extend_merged_track_
+Es llamada al final del flujo, después de _extend_merged_track_
 
 ## Dependencias
 
