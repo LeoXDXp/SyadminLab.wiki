@@ -20,3 +20,8 @@ Es llamada al final del flujo, después de _extend_merged_track_
 ## Código Fuente
 
 Código fuente disponible como gist en [write_to_mdf](https://gist.github.com/LeoXDXp/9a49c21d686dd480e0e189348d925255)
+
+## Funciones relacionadas
+* [read_mdf_tracks](#)
+* [read_mdfs_basic](#)
+* [create_track_slices_csv](#)
