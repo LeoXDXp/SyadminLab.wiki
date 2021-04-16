@@ -42,7 +42,7 @@ pip install pandas
 ## Jupyter notebook
 100. Una vez allí, con podman, ejecutar:
 ```
-podman run --rm -ti --name jupy-note -p 8888:8888 jupyter/scipy-notebook
+podman run --rm -ti --name jupy-note -v $HOME/jupy-vol/:/home/jovyan/work -p 8888:8888 jupyter/scipy-notebook
 ```
 
 * En caso de que exista más de una imagen posible de seleccionar, elija la última.
