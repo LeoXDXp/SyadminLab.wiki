@@ -29,25 +29,35 @@ useradd -U calcetin.con.rombosman
 passwd calcetin.con.rombosman
 su -l calcetin.con.rombosman
 ``` 
-5. Una vez allí, con podman, ejecutar:
+## Alpine y Pandas
+
+6. En la imagen de alpine, instalar pandas
+```
+podman run -ti --rm alpine
+apk add py3-pip
+pip install pandas
+```
+7.
+
+## Jupyter notebook
+100. Una vez allí, con podman, ejecutar:
 ```
 podman run --rm -ti --name jupy-note -p 8888:8888 jupyter/scipy-notebook
 ```
 
+* En caso de que exista más de una imagen posible de seleccionar, elija la última.
 * Existen múltiples imagenes de jupter notebooks listas con distintas librerias para diversas tareas
   - [Imagenes disponibles]()
   - [Container Options for Jupy notebooks](https://jupyter-docker-stacks.readthedocs.io/en/latest/using/common.html#notebook-options)
 
-* 
-```
-podman run --rm -ti --name jupy-note -p 8080:8888 -h <> jupyter/scipy-notebook
-```
 
-
-* 
+101. Cierre el proceso ejecutandose y asignele un hostname al container:
+```
+# Ctrl + c  para cancelar/cerrar el container
+podman run --rm -ti --name jupy-note -p 8888:8888 -h <rombosman> jupyter/scipy-notebook
+```
+102. Dada la volatilidad de un container, vamos a crear un volumen
 ```
 mkdir -p ~/jupy-vol/
-podman run --rm -ti --name jupy-note -p 8080:8888 -v $HOME/jupy-vol/:/home/jovyan/work jupyter/scipy-notebook
-
-
+podman run --rm -ti --name jupy-note -p 8888:8888 -v $HOME/jupy-vol/:/home/jovyan/work jupyter/scipy-notebook
 ```
