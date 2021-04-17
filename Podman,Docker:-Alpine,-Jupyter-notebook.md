@@ -37,10 +37,9 @@ podman run -ti --rm alpine
 apk add py3-pip
 pip install pandas
 ```
-7.
 
 ## Jupyter notebook
-100. Una vez allí, con podman, ejecutar:
+100. Una vez en su máquina virtual, con podman, ejecutar:
 ```
 podman run --rm -ti --name jupy-note -v $HOME/jupy-vol/:/home/jovyan/work -p 8888:8888 jupyter/scipy-notebook
 ```
@@ -61,3 +60,4 @@ podman run --rm -ti --name jupy-note -p 8888:8888 -h <rombosman> jupyter/scipy-n
 mkdir -p ~/jupy-vol/
 podman run --rm -ti --name jupy-note -p 8888:8888 -v $HOME/jupy-vol/:/home/jovyan/work jupyter/scipy-notebook
 ```
+
