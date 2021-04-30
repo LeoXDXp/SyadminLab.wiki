@@ -2,7 +2,7 @@
 
 Existe un servicio, llamado _Extractor_, el cual es accedido por usuarios para generar boletines de peligrosidad ante tsunamis, así como revisar boletines previamente emitidos. Este servicio cuenta con varias URLs, las que pueden ser accedidas por los usuarios, o por otros servicios mediante la API que ofrece.
 
-El servicio extractor tiene al menos 2 URLs que son de accedidas por servicios críticos, lo que convierte a estas 2 URLs en elementos que deben estar siempre disponibles. Se identifica al servicio _Extractor_ como crítico.
+El servicio extractor tiene al menos 2 URLs que son accedidas por servicios críticos, lo que convierte a estas 2 URLs en elementos que deben estar siempre disponibles. Se identifica al servicio _Extractor_ como crítico.
 
 Los servicios críticos que consultan a _Extractor_ son el frontend para análisis de peligrosidad de un tsunami, llamado SSD, y el servicio TTT, el cual calcula los tiempos de arribo de un tsunami. Estos servicios cuentan con restricciones de desempeño debido a su importancia para decretar evacuaciones en casos de catástrofe, definidas en un SLA.
 
