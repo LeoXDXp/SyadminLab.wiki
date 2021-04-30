@@ -14,12 +14,12 @@ Es una métrica o medida para definir la calidad de un servicio. Para el caso de
 
 ## SLO
 Es la meta u objetivo a cumplir con respecto a los SLIs.
-* Para el SLI 1, errores HTTP 500, el objetivo es que el número de errores de este tipo no represente más del 2% de los código HTTP resultantes de las llamadas hechas a _Extractor_, durante 1 hora.
+* Para el SLI 1, errores HTTP 500, el objetivo es que el número de errores de este tipo no represente más del 1% de los código HTTP resultantes de las llamadas hechas a _Extractor_, durante 1 día.
 * Para el SLI 2, se espera que las 2 URLs críticas (/api/decision/ y /api/fp/) no tengan un tiempo de respuesta mayor a 5 milisegundos, en ningún caso.
 
 ## SLA
-Es un compromiso legal con el cliente/usuario final, en el que se dispone de penalizaciones, por lo general monetarias, al incumplir alguno de los compromisos técnicos pactados. En el caso de ejemplo, el SLA indica:
-1. La indisponibilidad del sistema implica una multa de 10 UF en caso de que se trate de un ejercicio oficial de preparación, mientras que para un caso de emergencia real, la multa es de 100UF.
+Es un compromiso legal con el cliente/usuario final, en el que se dispone de penalizaciones, por lo general monetarias, al incumplir alguno de los compromisos pactados. No necesariamente puede indicar de forma clara el equivalente técnico con un SLO o la forma que se medirá mediante un SLI. En el caso de ejemplo, el SLA indica:
+1. Un sistema definido como crítico debe tener las suficientes redundancias para que las intermitencias del sistema web no representen más de un 3% del uso total del sistema. El no cumplimiento de este punto implica una multa de 10 UF por día de incumplimiento.
 2. Una penalización monetaria de 0.5UF por cada llamada a las URLs críticas que tome más de 8 milisegundos (penalización por problemas de desempeño).
 
 
