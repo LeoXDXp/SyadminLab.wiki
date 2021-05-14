@@ -12,7 +12,7 @@
 useradd -U calcetin.con.rombosman
 passwd calcetin.con.rombosman
 su -l calcetin.con.rombosman
-
+```
 
 4. Ejecutar los siguientes comandos, y comparar
 ```
@@ -26,7 +26,6 @@ su -l docker-user
 docker ps
 ````
 
-``` 
 ## Alpine y Pandas: Sistemas Operativo y Gestores de Paquetes
 * Que es Alpine?
 * Que es Pandas?
