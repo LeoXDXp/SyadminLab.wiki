@@ -1,6 +1,6 @@
 #### Loguearse en ECR con las crendenciales indicadas en el paso 7 de la guía AWS ECR Tutorial
 * Recuerde reemplazar los valores por los que le correspondan, según lo indicado en el paso 7
-* Reemplazar docker por podman
+* **Reemplazar docker por podman**
 
 ```
 mkdir -p ~/.aws/
