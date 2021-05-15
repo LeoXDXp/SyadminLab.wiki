@@ -17,3 +17,5 @@ Login Succeeded!
 ```
 podman push mti/nginx:leo 105016527120.dkr.ecr.us-east-1.amazonaws.com/mti2021-nginx:latest
 ```
+
+* La URI (lo que aparece a la derecha del tag) es lo que es necesario para el paso 4 de la guía AWS ECS Tutorial
