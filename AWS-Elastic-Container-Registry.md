@@ -1,9 +1,15 @@
 #### Loguearse en ECR con las crendenciales indicadas en el paso 7 de la guía AWS ECR Tutorial
 * Recuerde reemplazar los valores por los que le correspondan, según lo indicado en el paso 7
+* Reemplazar docker por podman
 
 ```
 mkdir -p ~/.aws/
-[xdxv@xdxv ~]$ podman run --rm -it -v ~/.aws:/root/.aws:Z amazon/aws-cli ecr get-login-password --region us-east-1 | podman login --username AWS --password-stdin 105016527120.dkr.ecr.us-east-1.amazonaws.com
+```
+
+```
+podman run --rm -it -v ~/.aws:/root/.aws:Z amazon/aws-cli ecr get-login-password --region us-east-1 | *podman* login --username AWS --password-stdin 105016527120.dkr.ecr.us-east-1.amazonaws.com
+
+Ej: podman run --rm -it -v ~/.aws:/root/.aws:Z amazon/aws-cli ecr get-login-password --region us-east-1 | podman login --username AWS --password-stdin 105016527120.dkr.ecr.us-east-1.amazonaws.com
 Login Succeeded!
 ```
 
