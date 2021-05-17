@@ -1,4 +1,15 @@
-# Construir imagen
+# Imagen a construir
+## Dockerfile
+El contenido de la imagen a construir consiste en lo siguiente:
+ * Recuerde personalizar el contenido de la página hello.html cambiando el mensaje dentro del echo
+```
+FROM nginx
+# Cambiar Hi por nombre y mensaje
+RUN echo "Hi from Leo" >> /usr/share/nginx/html/hello.html
+```
+
+## Construcción
+
 Se va a construir una imagen en base a nginx, con un archivo adicional, llamado hello.html, el cual debe personalizar. Luego, debe construir la imagen con el comando:
 * Reemplazar en <subtag> o en <version> con su nombre o login
 ```
